@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ejer1 js</title>
+    <style>
+        .caja{
+            background-color: rgb(87, 216, 104);
+            color: rgb(0, 0, 0);
+            font-size: 30px;
+            width: 76%;
+            margin:10px;  
+            padding: 20px; 
+            text-align: justify;  
+            border-radius: 40px;               
+        }
+
+        .ocultar{
+            display: none;
+
+        }
+
+        button{
+            width: 200px;
+            height: 40px;
+            font-size: 25px;
+            background-color: olive;
+            color:black;
+            border-radius: 10px;
+            border: 5px solid blanchedalmond;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="caja">
+        <h1 style="text-align: center;">Javascript</h1>
+        <p id="texto">¿Qué es JavaScript?
+JavaScript es un lenguaje de programación ligero e interpretado que permite agregar interactividad y dinamismo a las páginas web. Es una de las tecnologías fundamentales del desarrollo web, junto con HTML y CSS. Mientras que HTML estructura el contenido y CSS define su apariencia, JavaScript se encarga de implementar comportamientos dinámicos y responder a las interacciones del usuario.
+
+Por ejemplo, con JavaScript puedes realizar tareas como:
+
+Actualizar contenido dinámicamente sin recargar la página.
+
+Crear animaciones en gráficos 2D y 3D.
+
+Controlar multimedia como videos y audios.
+
+Manejar eventos como clics, desplazamientos o entradas de teclado.</p>
+
+<button id="btn_boton" onclick="ocultarMostrarTexto()"> Ocultar</button>
+
+
+ </div>
+
+
+    <script>
+        function ocultarMostrarTexto (){
+            const texto=document.getElementById("texto");
+            const boton=document.getElementById("btn_boton");
+            texto.classList.toggle("ocultar");
+            
+            if (texto.classList.contains("ocultar")) {
+                boton.textContent="mostrar";
+            } else{
+                    this.textContent="ocultar";
+                }
+            }
+        
+        
+
+    </script>
+</body>
+</html>
